@@ -1,0 +1,20 @@
+# Thermal Syndrome Decoding
+
+> Exact Choi entanglement fidelity for one-shot recovery on a four-level system, with separate optima for covariant Gibbs-preserving channels and energy-conserving unitaries with finite Gibbs baths.
+
+## Science
+
+- [Project overview](README.md): main optima, physical protocol and reading routes.
+- [Model and score](science/model.md): logical encoding, supplied noise, unchanged reference, energy modes and decoder classes.
+- [Covariant decoder](science/covariant-decoder.md): population and positivity bounds, optimizer and attaining Kraus operators.
+- [Thermal decoder](science/thermal-decoder.md): arbitrary-bath upper bound, dimension constraint, resonant-pair circuit and finite-size fidelity.
+- [Same-temperature noise](science/thermal-noise.md): seven-level noise implementation and its decoder gap.
+- [Related work](references/RELATED_WORK.md): attribution and scientific boundaries.
+
+## Learning and verification
+
+- [Learning guide](learning/README.md): ordered route through the source, milestones and worked example.
+- [Watrous bridge](learning/WATROUS_BRIDGE.md): partial trace, channel representations and fidelity conventions.
+- [Milestones](learning/MILESTONES.md): 30 understanding targets from mathematical tools to the construction and converse.
+- [Worked example](learning/WORKED_EXAMPLE.md): concrete bath, probabilities and Choi score.
+- [Reproduction](verification/README.md): check commands, expected outputs and coverage.
