@@ -9,7 +9,7 @@ c=\langle0,a|\mathcal R(|0,a\rangle\langle0,b|)|0,b\rangle.
 Covariance eliminates the contribution of the syndrome coherence because its Bohr frequency differs from the target code frequency. The Choi fidelity is
 
 ```math
-F_e=\frac{p(x_{0a}+x_{0b}+2\operatorname{Re}c)+(1-p)(u+v)}4.
+F_e=\frac{p(x_{0a}+x_{0b}+2\mathrm{Re}c)+(1-p)(u+v)}4.
 ```
 
 ## Converse for an arbitrary finite Gibbs bath
@@ -20,24 +20,24 @@ Let $`\mathcal B_E`$ be the bath space of energy $`E`$, with dimension $`D_E`$ a
 A_E A_E^\dagger+C_E C_E^\dagger\le I_{\mathcal B_E}.
 ```
 
-The bath trace gives $`c=Z^{-1}\sum_E e^{-\beta E}\operatorname{Tr}(A_E B_E^\dagger)`$. Since $`\|B_E\|_\infty\le1`$, trace-norm duality and operator monotonicity of the square root give
+The bath trace gives $`c=Z^{-1}\sum_E e^{-\beta E}\mathrm{Tr}(A_E B_E^\dagger)`$. Since $`\|B_E\|_\infty\le1`$, trace-norm duality and operator monotonicity of the square root give
 
 ```math
-|c|\le\frac1Z\sum_E e^{-\beta E}\operatorname{Tr}\sqrt{I_{\mathcal B_E}-C_E C_E^\dagger}.
+|c|\le\frac1Z\sum_E e^{-\beta E}\mathrm{Tr}\sqrt{I_{\mathcal B_E}-C_E C_E^\dagger}.
 ```
 
 The nonzero spectra of $`C_E C_E^\dagger`$ and $`C_E^\dagger C_E`$ agree. Accounting for their zero eigenvalues gives the exact identity
 
 ```math
-\operatorname{Tr}\sqrt{I_{\mathcal B_E}-C_E C_E^\dagger}
+\mathrm{Tr}\sqrt{I_{\mathcal B_E}-C_E C_E^\dagger}
 =D_E-D_{E-h_+}
- +\operatorname{Tr}\sqrt{I_{\mathcal B_{E-h_+}}-C_E^\dagger C_E}.
+ +\mathrm{Tr}\sqrt{I_{\mathcal B_{E-h_+}}-C_E^\dagger C_E}.
 ```
 
 The sums can include all bath energies and their translates by $`h_+`$. Reindexing the source energies in the weighted sum therefore gives $`1-r`$ from the dimension difference. The transfer probability and the coherence obey
 
 ```math
-u=\frac1Z\sum_E e^{-\beta(E-h_+)}\operatorname{Tr}(C_E^\dagger C_E),
+u=\frac1Z\sum_E e^{-\beta(E-h_+)}\mathrm{Tr}(C_E^\dagger C_E),
 \qquad
 |c|\le 1-r+r\sqrt{1-u}.
 ```
@@ -78,7 +78,7 @@ p+(1-w)\max_{0\le t\le1}
 \frac{At+2pr(\sqrt{1-t}-1)}4.
 ```
 
-Because $`t=0`$ gives zero in the maximization, using $`w\ge w_D`$ can only increase this upper bound. The physical decoder attains it at every bath dimension. Use a nondegenerate Gibbs ladder of $`D`$ levels with energies $`nh_+`$, $`n=0,\ldots,D-1`$. For each $`1\le n<D`$, rotate the two states
+Because $`t=0`$ gives zero in the maximization, using $`w\ge w_D`$ can only increase this upper bound. The physical decoder attains it at every bath dimension. Use a nondegenerate Gibbs ladder of $`D`$ levels with energies $`nh_+`$, $`n=0,\ldots,D-1`$. For each $`1\le n\lt D`$, rotate the two states
 
 ```math
 |1,a\rangle|n-1\rangle_B
@@ -123,7 +123,7 @@ The dimension result counts the entire Gibbs bath available to the decoder, incl
 
 ## Comparison with the relaxation
 
-For $`0<t\le1`$ and $`0<r<1`$, strict concavity gives
+For $`0\lt t\le1`$ and $`0\lt r\lt1`$, strict concavity gives
 
 ```math
 \sqrt{1-rt}>1-r+r\sqrt{1-t}.

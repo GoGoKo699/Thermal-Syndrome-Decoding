@@ -27,7 +27,7 @@ The error-copy coherence $`|1\rangle\langle2|`$ oscillates at a different Bohr f
 
 ```math
 F_{\mathrm e}
-=\frac{x+y+2\operatorname{Re}c+u+v}{8}
+=\frac{x+y+2\mathrm{Re}c+u+v}{8}
 =\frac{33}{64}.
 ```
 

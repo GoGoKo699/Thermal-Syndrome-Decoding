@@ -1,6 +1,6 @@
 # Model and fidelity
 
-Let $`L=\operatorname{span}\{|a\rangle,|b\rangle\}`$ be an unknown logical qubit. The physical system has orthogonal code and syndrome copies, with isometries $`V_j|\ell\rangle=|j,\ell\rangle`$, $`j\in\{0,1\}`$. The target code is the copy $`j=0`$. The physical Hamiltonian is diagonal in this basis, with energies $`E_{j\ell}`$. Fix an inverse temperature $`\beta>0`$ and use the same Hamiltonian and temperature before and after recovery.
+Let $`L=\mathrm{span}\{|a\rangle,|b\rangle\}`$ be an unknown logical qubit. The physical system has orthogonal code and syndrome copies, with isometries $`V_j|\ell\rangle=|j,\ell\rangle`$, $`j\in\{0,1\}`$. The target code is the copy $`j=0`$. The physical Hamiltonian is diagonal in this basis, with energies $`E_{j\ell}`$. Fix an inverse temperature $`\beta>0`$ and use the same Hamiltonian and temperature before and after recovery.
 
 The main model applies the known noise channel from the logical input to the physical system
 
@@ -34,10 +34,10 @@ Here time is measured with $`\hbar=1`$. The Gibbs operator may be left unnormali
 A **thermal operation** has the form
 
 ```math
-\mathcal R(X)=\operatorname{Tr}_B\!
+\mathcal R(X)=\mathrm{Tr}_B\!
 \left[U(X\otimes\gamma_B)U^\dagger\right],
 \qquad
-\gamma_B=\frac{e^{-\beta H_B}}{\operatorname{Tr}e^{-\beta H_B}},
+\gamma_B=\frac{e^{-\beta H_B}}{\mathrm{Tr}e^{-\beta H_B}},
 \qquad
 [U,H\otimes I+I\otimes H_B]=0.
 ```

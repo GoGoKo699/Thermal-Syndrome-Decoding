@@ -36,7 +36,7 @@ K_{j,\delta}=
 \sqrt{x_{j\ell}}\,|0,\ell\rangle\langle j,\ell|.
 ```
 
-The Kraus effects sum to a diagonal operator at most the identity. Each Kraus operator is in one frequency mode, so the map is covariant. The Gibbs constraints say $`\mathcal K(\Gamma)\le\Gamma`$. Define $`D=I-\mathcal K^\dagger(I)`$ and $`S=\Gamma-\mathcal K(\Gamma)`$. Both commute with $`H`$ and are positive, with $`\operatorname{Tr}S=\operatorname{Tr}(D\Gamma)`$. If this trace is positive, add the channel component $`X\mapsto \operatorname{Tr}(DX)S/\operatorname{Tr}S`$. Otherwise $`D=0`$ by full rank of $`\Gamma`$, and no component is needed. This gives a trace-preserving, Gibbs-preserving covariant channel. The displayed Kraus operators contribute the variational objective to the Choi score. The added component contributes a nonnegative amount, so at a maximizing $`x`$ the converse gives equality.
+The Kraus effects sum to a diagonal operator at most the identity. Each Kraus operator is in one frequency mode, so the map is covariant. The Gibbs constraints say $`\mathcal K(\Gamma)\le\Gamma`$. Define $`D=I-\mathcal K^\dagger(I)`$ and $`S=\Gamma-\mathcal K(\Gamma)`$. Both commute with $`H`$ and are positive, with $`\mathrm{Tr}S=\mathrm{Tr}(D\Gamma)`$. If this trace is positive, add the channel component $`X\mapsto \mathrm{Tr}(DX)S/\mathrm{Tr}S`$. Otherwise $`D=0`$ by full rank of $`\Gamma`$, and no component is needed. This gives a trace-preserving, Gibbs-preserving covariant channel. The displayed Kraus operators contribute the variational objective to the Choi score. The added component contributes a nonnegative amount, so at a maximizing $`x`$ the converse gives equality.
 
 ## Binary syndrome with opposite shifts
 
